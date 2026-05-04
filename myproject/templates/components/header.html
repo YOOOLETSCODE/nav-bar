@@ -1,0 +1,17 @@
+{% load static %}
+
+<div class="nav-container">
+        <nav class="links-container">
+            <a href="{% url 'home' %}">
+                <img src="{% static 'images/logo.webp' %}" alt="Logo" width="100" height="100">
+            </a>
+            <ul class="nav-links">
+             <li><a href="{% url 'home' %}">Home</a></li>
+             <li><a href="{% url 'about' %}">About</a></li>
+             <li><a href="{% url 'services' %}">Services</a></li>
+             <!-- <li><a href="">Address</a></li> -->
+             <li><a href="{% url 'contact' %}">Contact</a></li>
+            </ul>
+            <i class="fa-solid fa-bars" id="menu-icon"></i>
+        </nav>
+    </div>
